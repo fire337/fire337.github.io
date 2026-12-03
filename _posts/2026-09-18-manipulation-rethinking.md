@@ -45,10 +45,10 @@ It is difficult for vision to capture contact with an object as their is slightl
 
 # New Embodied Manipulation Setup
 As discussed above, new setup of a manipulation robot should contain high resolution head camera, robotic arm with joint motors, dexterous end effector with tactile sensor and action model with visual memory. Wrist camera is removed and the new setup is more compatible with human.   
-Large amount of work will be done in data scaling, we should go in a way right way from the beginning of scaling.
+Large amount of work will be done in data scaling, we should go in a right way from the beginning of scaling.
 
 # Looking Forward
-Think twice from the first principle is important. I am glad if you are interested in the topics above and any discussion is welcomed through X, gamil or github. I'm also looking for research cooperation.
+Think twice from the first principle is important. I am glad if you are interested in the topics above and any discussion is welcomed through X, gmail or github. I'm also looking for research cooperation.
 
 # Reference
 
