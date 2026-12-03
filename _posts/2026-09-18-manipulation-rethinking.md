@@ -40,11 +40,11 @@ TTT[^16] update the model parameters from testing distribution before making a p
 ## Dual Head View
 While observations are expanded through visual memory, object details are insufficient without wrist camera. Increasing resolution of head view is a good way to fix this problem. Humans can process high resolution visual input because they tend to focus on ROI(region of interest) and ignore unconcerned parts. We can retrieve further details from high resolution head camera inspired by humans. Two head cameras with dual view can also help understand depth and reconstruct 3D object better, making manipulation more precise. 
 
-## Tactile Sensor
-It is difficult for vision to capture contact with an object as their is slightly visual difference. Tactility  give more feedback and act as a good complement to vision, we don't need a wrist camera to capture contact details any more. Imagine a scene, you can lace your shoe with your eyes closed. You achieve this through daily practice and tactility. 
+## Tactile Sensor and Force Feedback
+It is difficult for vision to capture contact with an object as their is slightly visual difference. Tactility  gives more feedback and act as a good complement to vision, we don't need a wrist camera to capture contact details any more. Imagine a scene, you can lace your shoe with your eyes closed. You achieve this through daily practice and tactility. 
 
 # New Embodied Manipulation Setup
-As discussed above, new setup of a manipulation robot should contain high resolution head camera, robotic arm with joint motors, dexterous end effector with tactile sensor and VLA model with visual memory. Wrist camera is removed and the new setup is more compatible with human.   
+As discussed above, new setup of a manipulation robot should contain high resolution head camera, robotic arm with joint motors, dexterous end effector with tactile sensor and action model with visual memory. Wrist camera is removed and the new setup is more compatible with human.   
 Large amount of work will be done in data scaling, we should go in a way right way from the beginning of scaling.
 
 # Looking Forward
