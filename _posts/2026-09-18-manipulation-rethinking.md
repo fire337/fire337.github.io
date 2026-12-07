@@ -23,7 +23,7 @@ Long manipulation tasks rely on context and observations are expanded through vi
 Atkinson & Shiffrin[^7] proposed long-short memory in 1968 from cognitive psychology and lots of work[^8] used that idea in video understanding. Long-term memory can be compressed as memory token or summarized as textual memory.
 
 ### VAE-like Memory
-Compression methods, such as VAE and visual tokenization, are widely used in video generation models and world action models.
+Compression methods, such as VAE and visual tokenization, are widely used in video generation models and world action models[^17][^18].
 
 ### Streaming Memory
 Streaming memory is designed to continuously process incoming visual information while keeping constant computation[^9]. Same idea can be found in other aspect such as LSTM[^10] and Mamba[^11]. Streaming memory is more compatible with online inference.
@@ -83,3 +83,7 @@ Think twice from the first principle is important. I am glad if you are interest
 [^15]: [FVC: A New Framework towards Deep Video Compression in Feature Space](https://arxiv.org/abs/2105.09600)
 
 [^16]: [Test-Time Training with Self-Supervision for Generalization under Distribution Shifts](https://arxiv.org/abs/1909.13231)
+
+[^17]: [World Action Models are Zero-shot Policies](https://arxiv.org/pdf/2602.15922)
+
+[^18]: [Long-WAM: Scaling the Context of World-Action Models](https://arxiv.org/pdf/2610.10528)
