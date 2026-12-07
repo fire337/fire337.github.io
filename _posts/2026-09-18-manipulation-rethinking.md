@@ -84,6 +84,6 @@ Think twice from the first principle is important. I am glad if you are interest
 
 [^16]: [Test-Time Training with Self-Supervision for Generalization under Distribution Shifts](https://arxiv.org/abs/1909.13231)
 
-[^17]: [World Action Models are Zero-shot Policies](https://arxiv.org/pdf/2602.15922)
+[^17]: [World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922)
 
-[^18]: [Long-WAM: Scaling the Context of World-Action Models](https://arxiv.org/pdf/2610.10528)
+[^18]: [Long-WAM: Scaling the Context of World-Action Models](https://arxiv.org/abs/2610.10528)
