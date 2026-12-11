@@ -38,7 +38,9 @@ We can also prune visual tokens base on the manipulation instruction. SparseVLM[
 TTT[^16] update the model parameters from testing distribution before making a prediction. It might be an efficient way to represent long visual memory.
 
 ## Dual Head View
-While observations are expanded through visual memory, object details are insufficient without wrist camera. Increasing resolution of head view is a good way to fix this problem. Humans can process high resolution visual input because they tend to focus on ROI(region of interest) and ignore unconcerned parts. We can retrieve further details from high resolution head camera inspired by humans. Two head cameras with dual view can also help understand depth and reconstruct 3D object better, making manipulation more precise. 
+While observations are expanded through visual memory, object details are insufficient without wrist camera. Increasing resolution of head view is a good way to fix this problem. Humans can process high resolution visual input because they tend to focus on ROI(region of interest) and ignore unconcerned parts. We can retrieve further details from high resolution head camera inspired by humans.   
+
+Two head cameras with dual view can also help understand depth and reconstruct 3D object better, making manipulation more precise. Just like Atlas[^19], a framewise autoregressive model, which unifies reconstruction and generation to understand physical world better.
 
 ## Tactile Sensor and Force Feedback
 It is difficult for vision to capture contact with an object as their is slightly visual difference. Tactility  gives more feedback and act as a good complement to vision, we don't need a wrist camera to capture contact details any more. Imagine a scene, you can lace your shoe with your eyes closed. You achieve this through daily practice and tactility. 
@@ -87,3 +89,5 @@ Think twice from the first principle is important. I am glad if you are interest
 [^17]: [World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922)
 
 [^18]: [Long-WAM: Scaling the Context of World-Action Models](https://arxiv.org/abs/2610.10528)
+
+[^19]: [Long-WAM: Scaling the Context of World-Action Models](https://arxiv.org/abs/2612.12474)
